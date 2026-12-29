@@ -102,7 +102,7 @@ def main():
     if mode == "rl":
         if not os.path.exists(MODEL_PATH):
             print(f"Model bulunamadı: {MODEL_PATH}")
-            print("Önce trainai.py ile en az bir checkpoint oluşturmalısın.")
+            print("Önce train_selfplay.py ile en az bir checkpoint oluşturmalısın.")
             sys.exit(1)
         from stable_baselines3 import PPO
         print("Model yükleniyor:", MODEL_PATH)
